@@ -1,0 +1,6 @@
+{
+    "users":[
+        {"id":1,"name":"jhon","email":"jhon@kiet.edu"},
+        {"id":2,"name":"Ravi","email":"ravi@kiet.edu"}
+    ]
+}
